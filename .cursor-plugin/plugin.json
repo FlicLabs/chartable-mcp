@@ -1,0 +1,37 @@
+{
+  "name": "chartable",
+  "displayName": "Chartable",
+  "version": "1.0.0",
+  "description": "Zero-auth Streamable HTTP MCP server for Chartable (chartable-mcp v2.1.0, 5 live tools): generate Economist, Financial Times, NYT, Bloomberg, Swiss, and Linear editorial SVG charts and multi-period animated Bar Chart Races (/c/<id>), browse cited public-record datasets, query live Apple Podcasts Top 100 charts, and mint permanent Podcast SmartLinks (/s/<slug>).",
+  "author": {
+    "name": "Chartable",
+    "email": "hello@chartable.org"
+  },
+  "publisher": "FlicLabs",
+  "homepage": "https://chartable.org/mcp",
+  "repository": "https://github.com/FlicLabs/chartable-mcp",
+  "license": "MIT",
+  "logo": "assets/icon.png",
+  "category": "data",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "charts",
+    "data-visualization",
+    "bar-chart-race",
+    "svg",
+    "podcasts",
+    "smartlinks",
+    "apple-podcasts",
+    "streamable-http"
+  ],
+  "tags": [
+    "mcp",
+    "mcp-server",
+    "charts",
+    "data-visualization",
+    "bar-chart-race"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

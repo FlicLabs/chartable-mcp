@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chartable": {
+      "type": "http",
+      "url": "https://chartable.org/api/mcp"
+    }
+  }
+}
