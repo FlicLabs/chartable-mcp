@@ -5,13 +5,13 @@
     "email": "hello@chartable.org"
   },
   "metadata": {
-    "description": "Official Chartable Cursor plugin marketplace: Zero-auth MCP for Economist/FT/NYT SVG charts, bar races, Apple Podcasts charts & SmartLinks."
+    "description": "Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5."
   },
   "plugins": [
     {
       "name": "chartable",
       "source": ".",
-      "description": "Zero-auth Streamable HTTP MCP server for Chartable (chartable-mcp v2.1.0, 5 live tools): generate Economist, Financial Times, NYT, Bloomberg, Swiss, and Linear editorial SVG charts and multi-period animated Bar Chart Races (/c/<id>), browse cited public-record datasets, query live Apple Podcasts Top 100 charts, and mint permanent Podcast SmartLinks (/s/<slug>)."
+      "description": "Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5."
     }
   ]
 }

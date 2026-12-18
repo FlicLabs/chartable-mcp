@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.FlicLabs/chartable",
-  "title": "Chartable — AI Editorial Charts, Bar Races & Podcast SmartLinks MCP",
-  "description": "Zero-auth MCP for Economist/FT/NYT SVG charts, bar races, Apple Podcasts charts & SmartLinks.",
-  "version": "1.0.0",
+  "title": "Chartable — Chart SVGs & Podcast SmartLinks",
+  "description": "Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5.",
+  "version": "2.2.0",
   "websiteUrl": "https://chartable.org/mcp",
   "icons": [
     {

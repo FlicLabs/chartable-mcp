@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.0 · 2026-12-18
+
+Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5. Free previews and podcast tools. Publishing requires approval.
+
 All notable changes to `FlicLabs/chartable-mcp` are documented in this file.
 
 ## [1.0.0] - 2026-12-12

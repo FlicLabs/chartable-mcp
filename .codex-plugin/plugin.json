@@ -1,7 +1,7 @@
 {
   "name": "chartable",
-  "version": "1.0.0",
-  "description": "Zero-auth Streamable HTTP MCP server for Chartable (chartable-mcp v2.1.0, 5 live tools): generate Economist, Financial Times, NYT, Bloomberg, Swiss, and Linear editorial SVG charts and multi-period animated Bar Chart Races (/c/<id>), browse cited public-record datasets, query live Apple Podcasts Top 100 charts, and mint permanent Podcast SmartLinks (/s/<slug>).",
+  "version": "2.2.0",
+  "description": "Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5.",
   "author": {
     "name": "Chartable",
     "url": "https://chartable.org"
@@ -25,8 +25,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Chartable",
-    "shortDescription": "Editorial SVG charts, bar races & Apple Podcasts SmartLinks",
-    "longDescription": "Zero-auth Streamable HTTP MCP server for Chartable (chartable-mcp v2.1.0, 5 live tools): generate Economist, Financial Times, NYT, Bloomberg, Swiss, and Linear editorial SVG charts and multi-period animated Bar Chart Races (/c/<id>), browse cited public-record datasets, query live Apple Podcasts Top 100 charts, and mint permanent Podcast SmartLinks (/s/<slug>).",
+    "shortDescription": "Chart previews and podcast SmartLinks",
+    "longDescription": "Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5. Free previews and podcast tools. Publishing requires approval.",
     "developerName": "Chartable",
     "category": "Productivity",
     "capabilities": [
@@ -36,9 +36,9 @@
     "supportURL": "https://chartable.org/mcp",
     "privacyPolicyURL": "https://chartable.org/privacy",
     "defaultPrompt": [
-      "Create an Economist-style SVG chart and shareable permalink from my quarterly metrics table.",
-      "List Chartable's verified public datasets and generate a multi-period Bar Chart Race.",
-      "Fetch live Apple Podcasts Top Tech charts and mint a permanent Podcast SmartLink."
+      "Preview a chart without publishing it",
+      "List free datasets",
+      "Check the cost of a chart SVG without spending a credit"
     ],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png",
