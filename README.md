@@ -1,6 +1,6 @@
 # Chartable MCP
 
-Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5.
+Preview charts and SmartLinks free. Pay $0.50 per chart SVG via MPP or $5 for a 10-export pass.
 
 [Try a free example](https://chartable.org/mcp) · [Server card](https://chartable.org/.well-known/mcp/server-card.json) · [Registry manifest](https://chartable.org/.well-known/server.json)
 
@@ -18,6 +18,18 @@ Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5.
 ```
 
 Connect at https://chartable.org/api/mcp. Free chart previews carry a watermark. Get user approval before setting `publish: true`. Publishing is free and makes the chart and its data or the SmartLink public. SmartLinks track clicks. Apple processes podcast searches. Omit private details.
+
+## Private SVG export · $0.50 USD
+
+Preview for free with create_chart. Once the user approves $0.50 USD, call export_chart_once for one watermark-free SVG. A Machine Payments Protocol (MPP) client pays Starter Studio by card through Stripe. No pass or subscription required.
+
+Send the chart fields, approvedCents set to 50, and a new random requestId. Keep payment credentials in the MPP client, out of prompts and tool arguments.
+
+Chartable keeps payment and retry records. It doesn’t save or publish your chart.
+
+If delivery fails, retry the identical request within 24 hours of the first payment attempt only if your MPP client can reuse the original payment credential. Check your payment history before paying again. If you were charged and either can’t retry or still have no export, email founders@persist.org with the request ID. Never email credentials.
+
+## Use an export pass
 
 A $5 pass covers 10 exports across the website and MCP. No subscription. Open https://chartable.org/api/mcp/access in the browser where your pass is active, or buy one there through Stripe. Select “Create key.” Save `Authorization: Bearer <key>` in your client’s secret settings. Keep the key out of chat, tool inputs and URLs. Replacing it revokes the old key.
 
@@ -47,3 +59,4 @@ curl -sS https://chartable.org/api/mcp \
 ```
 
 [Website](https://chartable.org) · [Privacy](https://chartable.org/privacy) · [License](LICENSE)
+| `export_chart_once` | Preview for free with create_chart. Once the user approves $0.50 USD, call export_chart_once for one watermark-free SVG. A Machine Payments Protocol (MPP) client pays Starter Studio by card through Stripe. No pass or subscription required. |

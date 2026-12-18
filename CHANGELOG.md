@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.0 · 2026-12-18
+
+Preview for free with create_chart. Once the user approves $0.50 USD, call export_chart_once for one watermark-free SVG. A Machine Payments Protocol (MPP) client pays Starter Studio by card through Stripe. No pass or subscription required.
+
 ## 2.2.0 · 2026-12-18
 
 Preview charts and podcast SmartLinks. Get 10 watermark-free chart SVGs for $5. Free previews and podcast tools. Publishing requires approval.
